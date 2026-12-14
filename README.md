@@ -1,6 +1,25 @@
 # WORKFORCE360 AI
 ### Intelligent Workforce Planning & Human Capital Decision Intelligence Platform
 
+<p align="center">
+  <img src="assets/dashboard.png" alt="WORKFORCE360 AI Dashboard" width="100%">
+</p>
+
+<p align="center">
+  <strong>From workforce data to workforce intelligence.</strong>
+</p>
+
+WORKFORCE360 AI is an AI-powered workforce planning and human capital
+decision-intelligence platform designed to help Indian MSMEs make
+data-driven workforce decisions.
+
+
+
+
+
+# WORKFORCE360 AI
+### Intelligent Workforce Planning & Human Capital Decision Intelligence Platform
+
 **Turning workforce data into smarter people decisions.**
 
 WORKFORCE360 AI is an AI-powered workforce planning and human capital decision-intelligence platform designed to help Indian Micro, Small and Medium Enterprises (MSMEs) make informed, explainable and business-aligned workforce decisions.
