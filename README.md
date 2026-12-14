@@ -1,6 +1,6 @@
 # WORKFORCE360 AI
 ### Intelligent Workforce Planning & Human Capital Decision Intelligence Platform
-
+![WORKFORCE360 AI Dashboard](./Dashboard.png)
 <p align="center">
   <img src="./Dashboard.png" alt="WORKFORCE360 AI Dashboard" width="100%">
 </p>
