@@ -2,11 +2,7 @@
 ### Intelligent Workforce Planning & Human Capital Decision Intelligence Platform
 
 <p align="center">
-  <img src="assets/dashboard.png" alt="WORKFORCE360 AI Dashboard" width="100%">
-</p>
-
-<p align="center">
-  <strong>From workforce data to workforce intelligence.</strong>
+  <img src="./dashboard.png" alt="WORKFORCE360 AI Dashboard" width="100%">
 </p>
 
 WORKFORCE360 AI is an AI-powered workforce planning and human capital
